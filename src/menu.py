@@ -1,4 +1,4 @@
-"""Presentation layer: menu and user input."""
+"""Menu and user input."""
 from pathlib import Path
 from models import Expense
 from file_storage import FileStorage
