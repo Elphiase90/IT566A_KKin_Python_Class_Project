@@ -1,4 +1,4 @@
-"""An expense and its basic validation."""
+"""Basic validation."""
 from datetime import date as calendar_date
 from decimal import Decimal, InvalidOperation
 from uuid import uuid4, UUID
