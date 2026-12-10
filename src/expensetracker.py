@@ -1,4 +1,4 @@
-"""Business logic for the expense tracker."""
+"""Expense tracker."""
 import csv
 from pathlib import Path
 from models import valid_date
