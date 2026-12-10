@@ -1,7 +1,7 @@
--- Copy this file to create_user.local.sql and set a private password.
--- The application account is only allowed to read and save expenses.
-CREATE USER IF NOT EXISTS 'root'@'localhost'
-    IDENTIFIED BY 'PASSWORD';
+-- Create the expense tracker user
+CREATE USER IF NOT EXISTS 'expense_tracker_user'@'localhost'
+IDENTIFIED BY 'PASSWORD';
 
+-- Give the user permission to access expenses
 GRANT SELECT, INSERT, UPDATE ON `expense\_tracker`.*
-    TO 'root'@'localhost';
+TO 'expense_tracker_user'@'localhost';
