@@ -1,6 +1,6 @@
 database:
-  host: "127.0.0.1"
+  host: "localhost"
   port: 3306
-  user: "expense_tracker_app"
-  password: "CHANGE_ME_APP_PASSWORD"
+  user: "root"
+  password: "PASSWORD"
   database: "expense_tracker"
