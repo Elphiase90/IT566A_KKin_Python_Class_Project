@@ -1,0 +1,10 @@
+[[source]]
+url = "https://pypi.org/simple"
+verify_ssl = true
+name = "pypi"
+
+[packages]
+pyyaml = ">=6.0.2,<7"
+mysql-connector-python = ">=9.2,<10"
+
+[dev-packages]

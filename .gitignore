@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+config.yaml
+config/mysql-admin.cnf
+database/db_version_1/create_user.local.sql
+*.csv
+*.json
+!Pipfile.lock
